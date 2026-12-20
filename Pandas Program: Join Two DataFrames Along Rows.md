@@ -17,12 +17,29 @@ To write a Python program using Pandas to **join two DataFrames along rows** (ro
 ---
 
 ## 💻 Program
+```
+import pandas as pd
 
-<img width="675" height="309" alt="Screenshot 2026-12-10 112708" src="https://github.com/user-attachments/assets/1bc798ba-b59f-41f4-a4b9-9c7fbd2c9a7a" />
+student_data1 = pd.DataFrame({
+    'id': ['S1', 'S2'],
+    'name': ['Ravi', 'Kumar'],
+    'marks': [85, 90]
+})
+
+student_data2 = pd.DataFrame({
+    'id': ['S3', 'S4'],
+    'name': ['Priya', 'Divya'],
+    'marks': [78, 92]
+})
+
+new = pd.concat([student_data1, student_data2], axis=0)
+print(new)
+```
 
 ## Output
 
-<img width="393" height="179" alt="Screenshot 2026-12-10 112713" src="https://github.com/user-attachments/assets/1afd5232-11b8-477b-8d3d-d6df9e5bb0aa" />
+<img width="732" height="780" alt="Screenshot 2026-12-20 192513" src="https://github.com/user-attachments/assets/d4cf9a2f-7274-43fc-9174-15b85678cb57" />
+
 
 ## Result
 Thus, the Pandas program to join two DataFrames along rows and assign the data to a new DataFrame was written and executed successfully, and the output was verified.
