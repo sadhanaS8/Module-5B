@@ -12,11 +12,21 @@ To write a **NumPy** program that deletes the second column from a given 2D arra
 
 ## 🧾 Program
 
-<img width="693" height="250" alt="Screenshot 2026-12-10 112506" src="https://github.com/user-attachments/assets/9d3a8e21-bbba-42f2-8a08-464866989b35" />
+```
+import numpy as np
 
+n = int(input())
+a = np.array([list(map(int, input().split())) for _ in range(n)])
+c = np.array(list(map(int, input().split())))
+
+a = np.delete(a, 1, axis=1)
+a = np.insert(a, 1, c, axis=1)
+print(a)
+```
 ## Output
+<img width="1300" height="1170" alt="code_output" src="https://github.com/user-attachments/assets/2b8bf496-d33b-46b4-a227-f02076b31e21" />
 
-<img width="397" height="266" alt="Screenshot 2026-12-10 112512" src="https://github.com/user-attachments/assets/b9fcd809-b36c-4486-b2d7-753df78d3196" />
+
 
 ## Result
 Thus, the NumPy program to delete the second column of a 2D array and insert a new column in its place was written and executed successfully, and the output was verified.
