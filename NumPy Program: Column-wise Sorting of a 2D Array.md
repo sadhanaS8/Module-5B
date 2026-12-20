@@ -13,11 +13,29 @@ To write a **NumPy** program that sorts the elements in each column of a given 2
 
 ## 🧾 Program
 
-<img width="782" height="217" alt="Screenshot 2026-12-10 112253" src="https://github.com/user-attachments/assets/e78928b2-1c35-4e3a-9c53-fe48199b120f" />
+```
+import numpy as np
+
+# Example 2D array (3 rows x 3 columns)
+arr = np.array([
+    [34, 12, 55],
+    [8,  91, 23],
+    [45, 19, 10]
+])
+
+# Sort each column independently in ascending order
+sorted_arr = np.sort(arr, axis=0)
+
+print("Original 2D Array:")
+print(arr)
+
+print("\nColumn-wise Sorted 2D Array (axis=0):")
+print(sorted_arr)
+```
 
 ## Output
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/d45856c5-d1b3-46d7-8ed0-ca61fc15f409" />
 
-<img width="415" height="306" alt="Screenshot 2026-12-10 112301" src="https://github.com/user-attachments/assets/dacff7e3-4c7e-411d-9d02-07daa861f880" />
 
 ## Result
 Thus, the NumPy program to sort the elements in each column of a 2D array in ascending order was written and executed successfully, and the output was verified.
